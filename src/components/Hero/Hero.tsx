@@ -23,7 +23,7 @@ export function Hero() {
           <h3>Software Developer</h3>
         </Fade>
         <Fade direction="up" delay={0.6 * 1000}>
-          <p className="small-resume">2+ Years Experience</p>
+          <p className="small-resume">2.5+ Years Experience</p>
         </Fade>
         <Fade direction="up" delay={0.8 * 1000}>
           <BrowserRouter>
