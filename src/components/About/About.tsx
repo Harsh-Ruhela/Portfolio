@@ -1,16 +1,23 @@
 import { Container } from "./styles";
 import Profile from "../../assets/Animaed-Image.png";
-import python from "../../assets/Dot Net.png";
-import java from "../../assets/PostgreSQL.svg";
-import sqlServer from "../../assets/SQLServer.png";
+import netCore from "../../assets/NET_Core_Logo.png";
+import postgreSql from "../../assets/PostgresqlLogo.png";
+import sqlServer from "../../assets/sql-serverLogo.jpg";
 import htmlIcon from "../../assets/html-icon.svg";
 import cssIcon from "../../assets/css-icon.svg";
 import jsIcon from "../../assets/js-icon.svg";
-// import nodeIcon from "../../assets/node-icon.svg";
 import reactIcon from "../../assets/react-icon.svg";
 import typescriptIcon from "../../assets/typescript-icon.svg";
-import vueIcon from "../../assets/vue-icon.svg";
+import cSharpIcon from "../../assets/Logo_C_sharp.png";
 import boostrapIcon from "../../assets/bootstrap-icon.svg";
+import redux from "../../assets/redux.svg";
+import visualStudio from "../../assets/Visual_Studio_Icon.png";
+import vsCode from "../../assets/visual-studio-code.svg";
+import jQuery from "../../assets/jquery.jpg";
+import git from "../../assets/git-logo.png";
+import gitHub from "../../assets/github.svg";
+import azure from "../../assets/azure-logo.webp";
+
 import { Fade } from "react-awesome-reveal";
 
 
@@ -36,15 +43,8 @@ export function About() {
             I also work with CMS platforms like WordPress and Shopify to streamline content management.
           </p>
         </ScrollAnimation> */}
+        
         <Fade direction="left" delay={400}>
-          <div className="education">
-            <h3>Education:</h3>
-            <h4> Bachelor of Technology (B.Tech)</h4>
-            <p>Moradabad Institute of Technology, Moradabad </p>
-            <p>July 2019 - June 2023 | 8 CGPA</p>
-          </div>
-        </Fade>
-        <Fade direction="left" delay={550}>
           <div className="experience">
              <h3>Experience:</h3><h4>Software Developer</h4>
             <p>Pantagon Sign Securities Pvt Ltd | Noida, India</p>
@@ -60,13 +60,32 @@ export function About() {
           </div>
         </Fade>
 
+        <Fade direction="left" delay={650}>
+          <div className="education">
+            <h3>Education:</h3>
+            <h4> Bachelor of Technology (B.Tech)</h4>
+            <p>Moradabad Institute of Technology, Moradabad </p>
+            <p>July 2019 - June 2023 | 8 CGPA</p>
+          </div>
+        </Fade>
+
         <Fade direction="left" delay={0.4 * 1000}>
           <h3>Skills:</h3>
         </Fade>
         <div className="hard-skills">
           <div className="hability">
             <Fade direction="up" delay={0.10 * 1000}>
-              <img src={python} alt="python" />
+              <img src={netCore} alt="python" />
+            </Fade>
+          </div>
+          <div className="hability">
+            <Fade direction="up" delay={0.10 * 1000}>
+              <img src={cSharpIcon} alt="python" />
+            </Fade>
+          </div>
+          <div className="hability">
+            <Fade direction="up" delay={0.10 * 1000}>
+              <img src={jQuery} alt="jQuery" />
             </Fade>
           </div>
           <div className="hability">
@@ -76,17 +95,18 @@ export function About() {
           </div>
           <div className="hability">
             <Fade direction="up" delay={0.11 * 1000}>
-              <img src={java} alt="java" />
+              <img src={postgreSql} alt="java" />
             </Fade>
           </div>
+          
           <div className="hability">
-            <Fade direction="up" delay={0.12 * 1000}>
-              <img src={jsIcon} alt="JavaScript" />
+            <Fade direction="up" delay={0.13 * 1000}>
+              <img src={reactIcon} alt="React" />
             </Fade>
           </div>
           <div className="hability">
             <Fade direction="up" delay={0.13 * 1000}>
-              <img src={reactIcon} alt="React" />
+              <img src={redux} alt="React" />
             </Fade>
           </div>
           <div className="hability">
@@ -94,21 +114,11 @@ export function About() {
               <img src={typescriptIcon} alt="Typescript" />
             </Fade>
           </div>
-          {/* <div className="hability">
-            <ScrollAnimation animateIn="fadeInUp" delay={0.15 * 1000}>
-              <img src={vueIcon} alt="Vue" />
-            </ScrollAnimation>
-          </div>
           <div className="hability">
-            <ScrollAnimation animateIn="fadeInUp" delay={0.16 * 1000}>
-              <img src={wordpress} alt="Wordpress" />
-            </ScrollAnimation>
+            <Fade direction="up" delay={0.12 * 1000}>
+              <img src={jsIcon} alt="JavaScript" />
+            </Fade>
           </div>
-          <div className="hability">
-            <ScrollAnimation animateIn="fadeInUp" delay={0.17 * 1000}>
-              <img src={shopify} alt="shopify" />
-            </ScrollAnimation>
-          </div> */}
           <div className="hability">
             <Fade direction="up" delay={0.18 * 1000}>
               <img src={htmlIcon} alt="Html" />
@@ -122,6 +132,31 @@ export function About() {
           <div className="hability">
             <Fade direction="up" delay={0.20 * 1000}>
               <img src={boostrapIcon} alt="bootstrap" />
+            </Fade>
+          </div>
+          <div className="hability">
+            <Fade direction="up" delay={0.20 * 1000}>
+              <img src={azure} alt="bootstrap" />
+            </Fade>
+          </div>
+          <div className="hability">
+            <Fade direction="up" delay={0.20 * 1000}>
+              <img src={git} alt="bootstrap" />
+            </Fade>
+          </div>
+          <div className="hability">
+            <Fade direction="up" delay={0.20 * 1000}>
+              <img src={gitHub} alt="bootstrap" />
+            </Fade>
+          </div>
+          <div className="hability">
+            <Fade direction="up" delay={0.20 * 1000}>
+              <img src={visualStudio} alt="bootstrap" />
+            </Fade>
+          </div>
+          <div className="hability">
+            <Fade direction="up" delay={0.20 * 1000}>
+              <img src={vsCode} alt="bootstrap" />
             </Fade>
           </div>
         </div>

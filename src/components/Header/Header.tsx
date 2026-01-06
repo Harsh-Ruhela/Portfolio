@@ -2,7 +2,8 @@ import { Container } from './styles'
 import { BrowserRouter as Router } from 'react-router-dom'
 import { NavHashLink, HashLink } from 'react-router-hash-link'
 import { useState } from 'react'
-import Resume from '../../assets/Harsh Ruhela.pdf'
+import Resume from '../../assets/HarshRuhela_Resume.pdf'
+import Logo from '../../assets/favicon1.jpg';
 export function Header() {
   const [isActive, setActive] = useState(false)
   function toggleTheme() {
@@ -16,8 +17,7 @@ export function Header() {
     <Container className="header-fixed">
       <Router>
         <HashLink smooth to="#home" className="logo">
-          <span>{"<Harsh "}</span>
-          <span>{" Ruhela/>"}</span>
+          <span><img src={Logo} className='logo-Harsh' /></span>
         </HashLink>
         <input
           onChange={toggleTheme}
